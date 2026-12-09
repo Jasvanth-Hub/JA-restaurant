@@ -1,6 +1,6 @@
-# BBQ Restaurant Web Page
+# JA Restaurant Web Page
 
-Welcome to the BBQ Restaurant Web Page project! This project was developed as part of my training in full-stack web development using Flask and Python. It's a simple web page for a barbecue restaurant, showcasing their menu, location, and contact information.
+Welcome to the JA Restaurant Web Page project! This project was developed as part of my training in full-stack web development using Flask and Python. It's a simple web page for a barbecue restaurant, showcasing their menu, location, and contact information.
 
 ## Features
 
@@ -17,10 +17,6 @@ Welcome to the BBQ Restaurant Web Page project! This project was developed as pa
 
 To run this project locally, follow these steps:
 
-1. Open the `index.html` file in your web browser.
-2. Now you can see the restaurant, showcasing their menu, location, and contact information.
-
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
+1. git clone https://github.com/Jasvanth-Hub/JA-restaurant.git
+2. Open the `index.html` file in your web browser.
+3. Now you can see the restaurant, showcasing their menu, location, and contact information.
